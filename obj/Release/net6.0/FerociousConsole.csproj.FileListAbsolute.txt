@@ -1,0 +1,12 @@
+K:\FerociousModProject\ModSource\obj\Release\net6.0\FerociousConsole.csproj.AssemblyReference.cache
+K:\FerociousModProject\ModSource\obj\Release\net6.0\FerociousConsole.GeneratedMSBuildEditorConfig.editorconfig
+K:\FerociousModProject\ModSource\obj\Release\net6.0\FerociousConsole.AssemblyInfoInputs.cache
+K:\FerociousModProject\ModSource\obj\Release\net6.0\FerociousConsole.AssemblyInfo.cs
+K:\FerociousModProject\ModSource\obj\Release\net6.0\FerociousConsole.csproj.CoreCompileInputs.cache
+K:\FerociousModProject\ModSource\bin\Release\net6.0\FerociousConsole.deps.json
+K:\FerociousModProject\ModSource\bin\Release\net6.0\FerociousConsole.dll
+K:\FerociousModProject\ModSource\bin\Release\net6.0\FerociousConsole.pdb
+K:\FerociousModProject\ModSource\obj\Release\net6.0\FerociousConsole.dll
+K:\FerociousModProject\ModSource\obj\Release\net6.0\refint\FerociousConsole.dll
+K:\FerociousModProject\ModSource\obj\Release\net6.0\FerociousConsole.pdb
+K:\FerociousModProject\ModSource\obj\Release\net6.0\ref\FerociousConsole.dll
